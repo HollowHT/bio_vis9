@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="Biol_vis6/App.axaml" value="Biol_vis6/Biol_vis6.csproj" />
+        <entry key="Biol_vis6/GameWindow.axaml" value="Biol_vis6/Biol_vis6.csproj" />
+        <entry key="Biol_vis6/MainWindow.axaml" value="Biol_vis6/Biol_vis6.csproj" />
+      </map>
+    </option>
+  </component>
+</project>
